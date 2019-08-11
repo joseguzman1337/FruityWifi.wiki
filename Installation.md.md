@@ -41,5 +41,5 @@ Clone the MITMf repository, initialize and clone the repos submodules and instal
 
 You're ready to rock!
 
-python mitmf.py --help
+    python mitmf.py --help
 
