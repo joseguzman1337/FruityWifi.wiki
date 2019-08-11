@@ -18,7 +18,7 @@ Install virtualenvwrapper:
 
 #
 
-Edit your .bashrc or .zshrc file to source the virtualenvwrapper.sh script:, adding this line ate the of the file
+Edit your .bashrc or .zshrc file to source the virtualenvwrapper.sh script:, adding this line at the of the file
 #
 source /usr/local/bin/virtualenvwrapper.sh
 #
